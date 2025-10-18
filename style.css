@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f8f9fc;
+  color: #333;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background: linear-gradient(135deg, #6366f1, #4338ca);
+  color: white;
+  padding: 60px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+header p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+/* Filter Buttons */
+.filter-section {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.filter-btn {
+  background: #e0e7ff;
+  border: none;
+  color: #4338ca;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.filter-btn:hover {
+  background: #c7d2fe;
+}
+
+.filter-btn.active {
+  background: #4338ca;
+  color: white;
+}
+
+/* Blog Cards */
+.blog-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 20px 40px;
+}
+
+.blog-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+}
+
+.blog-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.blog-content {
+  padding: 15px;
+}
+
+.blog-content h3 {
+  color: #4338ca;
+  margin-bottom: 8px;
+}
+
+.blog-content p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.blog-date {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* Pagination */
+.pagination {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.page-btn {
+  background: #e0e7ff;
+  border: none;
+  color: #4338ca;
+  margin: 5px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.page-btn.active {
+  background: #4338ca;
+  color: white;
+}
+
+.page-btn:hover {
+  background: #c7d2fe;
+}
+
+/* Footer */
+footer {
+  background: #4338ca;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+}
